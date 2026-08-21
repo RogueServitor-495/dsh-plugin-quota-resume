@@ -1,0 +1,20 @@
+{
+  "name": "dsh-plugin-quota-resume",
+  "version": "0.1.0",
+  "description": "Quota-exhaustion delayed auto-resume: when an agent run is interrupted by a QUOTA error, wait until the quota window resets, then wake the agent and continue the task. Reads quota data from the dsh-plugin-deepseek-usage service when available.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-home-paths": "^0.1.0-rc.6",
+    "@deepseek-ai/dsh-llm": "^0.1.0-rc.6",
+    "@deepseek-ai/cordis": "^4.0.1"
+  },
+  "license": "MIT",
+  "files": [
+    "lib"
+  ]
+}
